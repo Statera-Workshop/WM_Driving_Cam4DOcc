@@ -1,0 +1,17 @@
+{
+ "name": "drv4_cam4docc",
+ "group": "P4_DRIVE",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not better than the constant map",
+ "metric": "val IoU of occupied cells, 0.5-2 s ahead",
+ "value": 0.1625,
+ "chance": 0.1903,
+ "first10_loss": 1.28146,
+ "last10_loss": 0.64915,
+ "gpu_h": 0.052,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-30 18:49",
+ "notes": "Cam4DOcc baseline (Ma et al. 2024): aligned voxel features of the past frames, 3D convolution network that predicts future occupancy and flow end to end; per step [0.188, 0.172, 0.154, 0.135], reference [0.19, 0.191, 0.19, 0.19]; with the images of other frames 0.1588; 4905 train / 813 val windows, 10000 steps, batch 6; peak VRAM 2.1 GiB; seed 777"
+}
